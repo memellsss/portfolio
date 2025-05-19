@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Calistoga&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <title>Portfólio de Melany Ayala</title>
+</head>
+<body>
+    <header>
+        <div class="language-selector-container">
+            <div class="language-selector">
+                <button onclick="changeLanguage('pt')">Português</button>
+                <button onclick="changeLanguage('en')">English</button>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#about">About me</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a class="hire-me-link" href="#hire">Hire me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="profile" class="hero">
+        <div class="hero-text">
+            <h1 class="name translate" data-translate="name">Melany <span class="fullname">Ayala</span></h1>
+            <p class="title translate" data-translate="title">Trainee Fullstack Developer</p>
+        </div>
+        <div class="hero-image">
+            <img class="profile-pic" src="./images/picture.jpg" alt="Foto de Melany Ayala">
+        </div>
+    </section>
+
+    <section id="about" class="about-me">
+        <h2 class="translate" data-translate="about_me_section_title">About me</h2>
+        <p class="translate" data-translate="about_me_text">Aqui você pode adicionar informações sobre você...</p>
+    </section>
+
+    <section id="certificates" class="certificates">
+        <h2 class="translate" data-translate="certificates_section_title">Certificates</h2>
+        <p class="translate" data-translate="certificates_text">Aqui você pode listar seus certificados...</p>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2 class="translate" data-translate="projects_section_title">Projects</h2>
+        <p class="translate" data-translate="projects_section_text">Aqui você pode mostrar seus projetos...</p>
+    </section>
+
+    <section id="hire" class="hire-me">
+        <h2 class="translate" data-translate="hire_me_section_title">Hire me</h2>
+        <p class="translate" data-translate="hire_me_text">Informações de contato ou um formulário para contratação...</p>
+    </section>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
