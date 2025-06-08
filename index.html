@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,6 +12,7 @@
         rel="stylesheet">
     <title>Portfólio de Melany Ayala</title>
 </head>
+
 <body>
     <header>
         <div class="language-selector-container">
@@ -21,18 +23,21 @@
         </div>
         <nav>
             <ul>
-                <li><a href="#profile">Profile</a></li>
-                <li><a href="#about">About me</a></li>
-                <li><a href="#certificates">Certificates</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a class="hire-me-link" href="#hire">Hire me</a></li>
+                <li><a href="#profile" class="translate" data-translate="profile">Profile</a></li>
+                <li><a href="#about" class="translate" data-translate="about">About me</a></li>
+                <li><a href="#certificates" class="translate" data-translate="certificates">Certificates</a></li>
+                <li><a href="#projects" class="translate" data-translate="projects">Projects</a></li>
+                <li><a class="hire-me-link translate" href="#hire" data-translate="hire">Hire me</a></li>
             </ul>
         </nav>
     </header>
 
     <section id="profile" class="hero">
         <div class="hero-text">
-            <h1 class="name translate" data-translate="name">Melany <span class="fullname">Ayala</span></h1>
+            <h1 class="name">
+                <span class="translate" data-translate="name">Melany</span>
+                <span class="fullname translate" data-translate="fullname">Ayala</span>
+            </h1>
             <p class="title translate" data-translate="title">Trainee Fullstack Developer</p>
         </div>
         <div class="hero-image">
@@ -42,7 +47,48 @@
 
     <section id="about" class="about-me">
         <h2 class="translate" data-translate="about_me_section_title">About me</h2>
-        <p class="translate" data-translate="about_me_text">Aqui você pode adicionar informações sobre você...</p>
+        <div>
+            <h3>Languages:</h3>
+            <ul>
+                <li>Portuguese- Native </li>
+                <li> English- B2 upper </li>
+                <li> France- A1</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Soft Skills:</h3>
+            <ul>
+                <li>Communication </li>
+                <li> Teamwork and Collaboration</li>
+                <li> Adaptability and Flexibility</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Hard Skills:</h3>
+            <ul>
+                <li>Java</li>
+                <li> JavaScript </li>
+                <li> Phyton</li>
+                <li> Git/ Github</li>
+                <li>HTML/CSS</li>
+                <li>AWS</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Education:</h3>
+            <ul>
+                <li>Study  Information Systems at FIAP  </li>
+                <li>Started in: January 2025 </li>
+                <li> Expected completion date: December 2029 </li>
+            </ul>
+        </div>
+        <div>
+            <h3>Softwares:</h3>
+            <img src="./images/figma.png" alt="figma">
+            <img src="./images/intelij.png" alt="intellij">
+            <img src="./images/ps.png" alt="photoshop">
+            <img src="./images/vs.png" alt="VS code">
+        </div>
     </section>
 
     <section id="certificates" class="certificates">
@@ -57,9 +103,11 @@
 
     <section id="hire" class="hire-me">
         <h2 class="translate" data-translate="hire_me_section_title">Hire me</h2>
-        <p class="translate" data-translate="hire_me_text">Informações de contato ou um formulário para contratação...</p>
+        <p class="translate" data-translate="hire_me_text">Informações de contato ou um formulário para contratação...
+        </p>
     </section>
 
     <script src="./js/script.js"></script>
 </body>
+
 </html>
