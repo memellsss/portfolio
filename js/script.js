@@ -6,7 +6,7 @@ const translations = {
         'projects': 'Projetos',
         'hire': 'Contratar',
         'name': 'Melany',
-        'fullname': 'Ayala', 
+        'fullname': 'Ayala',
         'title': 'Desenvolvedora Fullstack Trainee',
         'about_me_section_title': 'Sobre Mim',
         'about_me_text': 'Aqui você pode adicionar informações sobre você...',
@@ -45,3 +45,4 @@ function changeLanguage(lang) {
         element.textContent = translations[currentLanguage][key] || key;
     });
 }
+

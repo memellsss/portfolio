@@ -10,6 +10,7 @@
   --nav-hover-line: #1d2516;
   --hire-me-bg: rgba(30, 60, 3, 1);
   --hire-me-text: white;
+  --altbackground: rgba(251, 252, 246, 1);
 }
 
 html {
@@ -20,7 +21,7 @@ body {
   font-family: var(--body-font);
   background-color: var(--background);
   margin: 0;
-} 
+}
 
 header {
   background-color: var(--header);
@@ -104,6 +105,8 @@ nav a:hover::before {
   opacity: 0.9;
 }
 
+/* website start */
+
 .hero {
   display: flex;
   align-items: center;
@@ -113,6 +116,7 @@ nav a:hover::before {
   padding-bottom: 5rem;
   gap: 2rem;
   height: auto;
+  height: calc(45vh + 90.58px);
 }
 
 .hero-text {
@@ -157,16 +161,86 @@ nav a:hover::before {
   height: 100%;
 }
 
-.about-me,
-.certificates,
-.hire-me {
-  padding: 5rem 2.5rem;
-  text-align: center;
+.about-me {
+  background-color: var(--altbackground);
+  padding: 10px;
 }
 
-.about-me {
-  background-color: #e9ecef;
+.about-me h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.5em;
+  color: #314b30;
+}
 
+.about-content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  width: 25%;
+  min-width: 200px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  background-color: #e0e6d6;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.about-text h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.2em;
+  color: #314b30;
+}
+
+.about-text p {
+  margin: 5px 0;
+  color: #4b6b4a;
+}
+
+.hard-skills-box .hard-skills-columns {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+}
+
+.hard-skills-box .column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+}
+
+.hard-skills-box .column p {
+  margin: 3px 0;
+  white-space: nowrap;
+}
+
+.imagess {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.imagess img {
+  max-width: 30px;
+  height: auto;
+  object-fit: contain;
 }
 
 .hire-me {
@@ -187,8 +261,8 @@ p {
 
 
 .projects-section {
-    padding: 5rem 2.5rem;
-    text-align: center;
+  padding: 5rem 2.5rem;
+  text-align: center;
 }
 
 language-selector {
