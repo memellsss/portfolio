@@ -25,7 +25,6 @@
             <ul>
                 <li><a href="#profile" class="translate" data-translate="profile">Profile</a></li>
                 <li><a href="#about" class="translate" data-translate="about">About me</a></li>
-                <li><a href="#certificates" class="translate" data-translate="certificates">Certificates</a></li>
                 <li><a href="#projects" class="translate" data-translate="projects">Projects</a></li>
                 <li><a class="hire-me-link translate" href="#hire" data-translate="hire">Hire me</a></li>
             </ul>
@@ -46,71 +45,156 @@
     </section>
 
     <section id="about" class="about-me">
-    <h2 class="translate" data-translate="about_me_section_title">About me</h2>
+        <h2 class="translate" data-translate="about_me_section_title">About me</h2>
 
-    <div class="about-content-wrapper"> <div class="about-text">
-            <h3>Languages:</h3>
-            <p>Portuguese- Native</p>
-            <p>English- B2 upper</p>
-            <p>France- A1</p>
-            <p>Spanish- A1</p>
-        </div>
+        <div class="about-content-wrapper">
+            <div class="about-text">
+                <h3 class="translate" data-translate="languages">Languages:</h3>
+                <p class="translate" data-translate="portuguese_native">Portuguese - Native</p>
+                <p class="translate" data-translate="english_b2">English - B2 upper</p>
+                <p class="translate" data-translate="french_a1">French - A1</p>
+                <p class="translate" data-translate="spanish_a1">Spanish - A1</p>
+            </div>
 
-        <div class="about-text">
-            <h3>Soft Skills:</h3>
-            <p>Communication</p>
-            <p>Teamwork and Collaboration</p>
-            <p>Adaptability and Flexibility</p>
-        </div>
+            <div class="about-text">
+                <h3 class="translate" data-translate="soft_skills">Soft Skills:</h3>
+                <p class="translate" data-translate="communication">Communication</p>
+                <p class="translate" data-translate="teamwork">Teamwork and Collaboration</p>
+                <p class="translate" data-translate="adaptability">Adaptability and Flexibility</p>
+            </div>
 
-        <div class="about-text hard-skills-box">
-            <h3>Hard Skills:</h3>
-            <div class="hard-skills-columns">
-                <div class="column">
-                    <p>Java</p>
-                    <p>JavaScript</p>
-                    <p>Phyton</p>
-                </div>
-                <div class="column">
-                    <p>Git/ Github</p>
-                    <p>HTML/CSS</p>
-                    <p>SQL</p>
+            <div class="about-text hard-skills-box">
+                <h3 class="translate" data-translate="hard_skills">Hard Skills:</h3>
+                <div class="hard-skills-columns">
+                    <div class="column">
+                        <p class="translate" data-translate="java">Java</p>
+                        <p class="translate" data-translate="javascript">JavaScript</p>
+                        <p class="translate" data-translate="python">Python</p>
+                    </div>
+                    <div class="column">
+                        <p class="translate" data-translate="git">Git/ Github</p>
+                        <p class="translate" data-translate="html_css">HTML/CSS</p>
+                        <p class="translate" data-translate="sql">SQL</p>
+                    </div>
                 </div>
             </div>
+
+            <div class="about-text">
+                <h3 class="translate" data-translate="education">Education:</h3>
+                <p class="translate" data-translate="fiap">Study Information Systems at FIAP</p>
+                <p class="translate" data-translate="started">Started in: January 2025</p>
+                <p class="translate" data-translate="completion">Expected completion date: December 2029</p>
+            </div>
+
+            <div class="about-text imagess">
+                <h3 class="translate" data-translate="softwares">Softwares:</h3>
+                <img src="./images/figma.png" alt="figma">
+                <img src="./images/intelij.png" alt="intellij">
+                <img src="./images/ps.png" alt="photoshop">
+                <img src="./images/vs.png" alt="VS code">
+            </div>
+
         </div>
-
-        <div class="about-text">
-            <h3>Education:</h3>
-            <p>Study Information Systems at FIAP</p>
-            <p>Started in: January 2025</p>
-            <p>Expected completion date: December 2029</p>
-        </div>
-
-        <div class="about-text imagess">
-            <h3>Softwares:</h3>
-            <img src="./images/figma.png" alt="figma">
-            <img src="./images/intelij.png" alt="intellij">
-            <img src="./images/ps.png" alt="photoshop">
-            <img src="./images/vs.png" alt="VS code">
-        </div>
-
-    </div>
-</section>
-
-    <section id="certificates" class="certificates">
-        <h2 class="translate" data-translate="certificates_section_title">Certificates</h2>
-        <p class="translate" data-translate="certificates_text">Aqui você pode listar seus certificados...</p>
     </section>
 
     <section id="projects" class="projects-section">
-        <h2 class="translate" data-translate="projects_section_title">Projects</h2>
-        <p class="translate" data-translate="projects_section_text">Aqui você pode mostrar seus projetos...</p>
+        <h2 class="translate" data-translate="projects_section_title">My Projects</h2>
+        <div class="projects-container">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="translate" data-translate="heriny_title">Heriny</h3>
+                    <span class="project-badge translate" data-translate="heriny_badge">Web App</span>
+                </div>
+                <p class="project-description translate" data-translate="heriny_desc">Modern web application showcasing creative design and impressive functionality.</p>
+                <div class="project-links">
+                    <a href="https://heriny.vercel.app" target="_blank" class="project-link-btn translate" data-translate="view_live">View Live</a>
+                    <button class="preview-btn translate" data-translate="quick_preview" onclick="togglePreview(0)">Quick Preview</button>
+                </div>
+                <div class="preview-container" id="preview-0">
+                    <iframe src="https://heriny.vercel.app" title="Heriny Preview" class="preview-iframe"></iframe>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="translate" data-translate="travel_title">Travel App</h3>
+                    <span class="project-badge translate" data-translate="travel_badge">React App</span>
+                </div>
+                <p class="project-description translate" data-translate="travel_desc">A comprehensive travel planning application for your next adventure.</p>
+                <div class="project-links">
+                    <a href="https://travel-app-phi-one.vercel.app" target="_blank" class="project-link-btn translate" data-translate="view_live">View Live</a>
+                    <button class="preview-btn translate" data-translate="quick_preview" onclick="togglePreview(1)">Quick Preview</button>
+                </div>
+                <div class="preview-container" id="preview-1">
+                    <iframe src="https://travel-app-phi-one.vercel.app" title="Travel App Preview" class="preview-iframe"></iframe>
+                </div>
+            </div>
+        </div>
     </section>
 
     <section id="hire" class="hire-me">
         <h2 class="translate" data-translate="hire_me_section_title">Hire me</h2>
-        <p class="translate" data-translate="hire_me_text">Informações de contato ou um formulário para contratação...
-        </p>
+        
+        <div class="hire-container">
+            <div class="hire-intro">
+                <h3 class="translate" data-translate="hire_title">Let's Work Together</h3>
+                <p class="translate" data-translate="hire_description">I'm always open to new opportunities and challenges. If you liked my work and want to talk about how I can help your project, get in touch!</p>
+                
+                <a href="https://www.linkedin.com/in/melany-ayala-653a02301" target="_blank" class="linkedin-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    <span class="translate" data-translate="linkedin_btn">Connect on LinkedIn</span>
+                </a>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <h3 class="translate" data-translate="contact_form_title">Send Me a Message</h3>
+                
+                <div class="form-group">
+                    <label for="contact-name" class="translate" data-translate="contact_name">Your Name</label>
+                    <input 
+                        type="text" 
+                        id="contact-name" 
+                        name="name" 
+                        required 
+                        placeholder="Enter your name"
+                        class="form-input"
+                        data-placeholder="contact_placeholder_name"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email" class="translate" data-translate="contact_email">Your Email</label>
+                    <input 
+                        type="email" 
+                        id="contact-email" 
+                        name="email" 
+                        required 
+                        placeholder="Enter your email"
+                        class="form-input"
+                        data-placeholder="contact_placeholder_email"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message" class="translate" data-translate="contact_message">Your Message</label>
+                    <textarea 
+                        id="contact-message" 
+                        name="message" 
+                        rows="5" 
+                        required 
+                        placeholder="Tell me about your project..."
+                        class="form-input form-textarea"
+                        data-placeholder="contact_placeholder_message"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn translate" data-translate="contact_send">Send Message</button>
+            </form>
+        </div>
     </section>
 
     <script src="./js/script.js"></script>
