@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="555" viewBox="0 0 680 555">
+  <defs>
+    <linearGradient id="wood" x1=".95" x2=".07" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a36963"/>
+      <stop offset=".52" stop-color="#773b40"/>
+      <stop offset="1" stop-color="#4f252e"/>
+    </linearGradient>
+    <radialGradient id="petal-wash" cx=".51" cy=".25" r=".76">
+      <stop stop-color="#f4bcca"/>
+      <stop offset=".38" stop-color="#e8a0b5"/>
+      <stop offset=".69" stop-color="#cf708d"/>
+      <stop offset="1" stop-color="#a03a5d"/>
+    </radialGradient>
+    <linearGradient id="bud-wash" x1=".2" x2=".8" y1="0" y2="1">
+      <stop stop-color="#efb2c1"/>
+      <stop offset=".68" stop-color="#ce6e8c"/>
+      <stop offset="1" stop-color="#8c3a58"/>
+    </linearGradient>
+    <radialGradient id="heart">
+      <stop stop-color="#74334b"/>
+      <stop offset=".55" stop-color="#a24064" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#bd5377" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paint-edge" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".072" numOctaves="3" seed="19" result="brush"/>
+      <feDisplacementMap in="SourceGraphic" in2="brush" scale="3.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="pigment" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".33" numOctaves="3" seed="7"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .44  0 0 0 0 .15  0 0 0 0 .28  0 0 0 .42 -.13"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+    <g id="petal">
+      <path d="M-4 5C-15-2-23-15-27-31c-4-15-1-31 8-39 6-5 12-6 17-2 8-9 21-5 27 3 10 14 10 34 2 51C19-6 11 0-4 5Z" fill="url(#petal-wash)" stroke="#d07391" stroke-width="1.5"/>
+      <path d="M-20-59c-9 10-7 27 1 42 3 5 7 7 11 10-8-11-11-22-12-33-1-8 1-14 0-19Z" fill="#f8d6d9" opacity=".26"/>
+      <path d="M-13-13C-20-26-20-41-16-49c0 15 7 24 11 30 0-8-3-14-1-22 3 10 9 17 10 26 3-9 8-17 12-22-2 12-7 25-15 34Z" fill="#a9486b" opacity=".32"/>
+      <path d="M-24-48c0-9 3-15 8-19m32-3c6 4 11 10 13 18M6-4c13-9 19-20 21-33" fill="none" stroke="#f6c5d0" stroke-width="1.25" stroke-linecap="round" opacity=".52"/>
+    </g>
+    <g id="bloom">
+      <g filter="url(#paint-edge)">
+        <use href="#petal" transform="rotate(-5) scale(.99 1.04)"/>
+        <use href="#petal" transform="rotate(66) scale(.92 .91)"/>
+        <use href="#petal" transform="rotate(137) scale(.99 .97)"/>
+        <use href="#petal" transform="rotate(209) scale(1.04 .89)"/>
+        <use href="#petal" transform="rotate(281) scale(.97 1.02)"/>
+      </g>
+      <circle r="22" fill="url(#heart)"/>
+      <g fill="none" stroke="#853552" stroke-width="1.05" stroke-linecap="round" opacity=".87">
+        <path d="M-2 2Q1-13-6-26M0 1Q-4-13-12-18M0 0Q-13-12-21-11M0-1Q-19-4-27 1M0 1Q-16 3-21 12M2 0Q-7 13-12 20M0 1Q-2 9-1 24M0 0Q12 13 15 22M0 0Q11 7 24 10M1-1Q14 3 27-4M1 0Q15-6 20-18M1 0Q5-14 9-22"/>
+      </g>
+      <path d="M-6-26h.1m-6 8h.1m-9 7h.1m-6 12h.1m6 11h.1m9 8h.1m11 4h.1m16-2h.1m9-12h.1m3-14h.1m-7-14h.1m-11-4h.1" fill="none" stroke="#f1a9b4" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M-4 1c3-3 7-4 10 0-2 3-5 5-8 3Z" fill="#6e3049"/>
+    </g>
+    <g id="bud">
+      <path d="M-2 3c-4-6-17-11-19-24-3-13 7-25 19-28 12 2 19 18 17 27C12-10 7-4-2 3Z" fill="url(#bud-wash)" stroke="#d37c99" stroke-width="1.3"/>
+      <path d="M-6-2c8-11 14-19 12-34 5 8 5 16 2 23l-10 13m-2 2c-8-9-17-24-11-35-1 10 4 19 7 24Z" fill="#963e61" opacity=".47"/>
+      <path d="M-9-1c3 4 4 8 6 12C0 6 4 3 7-2 2 0-2 0-5-4Z" fill="#79434b"/>
+      <path d="M-13-32c-1-6 2-11 7-13" fill="none" stroke="#f6c5d0" stroke-width="1.5" opacity=".75"/>
+    </g>
+  </defs>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M694-11c-39 13-63 33-92 60-32 30-48 73-95 99-60 32-44 58-93 96-32 25-81 60-112 86-30 26-44 63-77 88-38 29-52 69-83 108" stroke="#3a1720" stroke-width="17"/>
+    <path d="M694-11c-39 13-63 33-92 60-32 30-48 73-95 99-60 32-44 58-93 96-32 25-81 60-112 86-30 26-44 63-77 88-38 29-52 69-83 108" stroke="url(#wood)" stroke-width="11"/>
+    <path d="M687-8c-45 19-62 36-84 55-33 29-49 76-99 103-59 32-44 57-93 95-55 43-79 55-113 87-24 22-43 61-74 84-38 29-54 72-82 108" stroke="#c88579" stroke-width="2" opacity=".56"/>
+    <g stroke="url(#wood)">
+      <path d="M559 107c-15-12-36-15-55-12m47 22c26 5 53-1 71-21m-70 23c18 20 24 46 48 60m-89-33c-17 18-20 39-28 58m-71 41c-22 0-32-23-51-32-27-13-50-9-74-23-21-13-31-24-50-28m139 113c10 23 16 48 37 64 16 13 28 29 39 46m-103-89c-6 26 3 52-11 69m-48-11c-22 3-58-5-83-6-43-4-67 21-107 15m66-7c-29-12-55-24-84-24m61 29c-19 13-27 26-44 35m135-13c10 22 9 43 21 63m-42-31c-19 12-47 17-58 30m14 27c3 8 9 16 12 25" stroke-width="5"/>
+      <path d="M618 100c18 0 28-14 35-25m-47 113c19 5 27 13 36 25M309 201c-18 1-30 7-38 17m85 6c-17 14-30 19-51 20m111 85c16-1 29-5 40-2m-32 19c6 17 8 34 18 45m-214 9c-17 8-36 6-49 17m-36 101c-15 12-27 16-41 22" stroke-width="3.3"/>
+    </g>
+    <path d="M603 49c-5 8-9 16-16 23m-43 55c-9 4-17 11-26 15m-48 41-9 19m-95 75-25 17m-72 71-13 17m-57 58-11 14" stroke="#d59a87" stroke-width="1.4" opacity=".46"/>
+  </g>
+
+  <g filter="url(#pigment)">
+    <use href="#bud" transform="translate(625 96) rotate(53) scale(.69)"/>
+    <use href="#bud" transform="translate(650 79) rotate(43) scale(.53)"/>
+    <use href="#bud" transform="translate(640 211) rotate(132) scale(.68)"/>
+    <use href="#bud" transform="translate(242 164) rotate(-49) scale(.59)"/>
+    <use href="#bud" transform="translate(271 216) rotate(-114) scale(.52)"/>
+    <use href="#bud" transform="translate(458 328) rotate(96) scale(.59)"/>
+    <use href="#bud" transform="translate(450 384) rotate(139) scale(.68)"/>
+    <use href="#bud" transform="translate(443 389) rotate(169) scale(.52)"/>
+    <use href="#bud" transform="translate(94 333) rotate(-78) scale(.63)"/>
+    <use href="#bud" transform="translate(110 392) rotate(-123) scale(.48)"/>
+    <use href="#bud" transform="translate(165 437) rotate(-125) scale(.53)"/>
+    <use href="#bud" transform="translate(243 449) rotate(166) scale(.55)"/>
+    <use href="#bud" transform="translate(155 524) rotate(161) scale(.42)"/>
+    <use href="#bud" transform="translate(104 540) rotate(-110) scale(.44)"/>
+    <use href="#bloom" transform="translate(507 101) rotate(14) scale(.88)"/>
+    <use href="#bloom" transform="translate(595 177) rotate(48) scale(.66 .59)"/>
+    <use href="#bloom" transform="translate(357 216) rotate(-19) scale(.94)"/>
+    <use href="#bloom" transform="translate(465 220) rotate(28) scale(.81)"/>
+    <use href="#bloom" transform="translate(215 258) rotate(29) scale(.68 .74)"/>
+    <use href="#bloom" transform="translate(259 326) rotate(6) scale(.9)"/>
+    <use href="#bloom" transform="translate(338 369) rotate(46) scale(.62 .65)"/>
+    <use href="#bloom" transform="translate(194 426) rotate(-20) scale(.51 .58)"/>
+  </g>
+</svg>
